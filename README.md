@@ -42,4 +42,4 @@ Python, Django e Django REST Framework no back-end, React e Vite no front-end. O
 
 ## O que vem depois
 
-Quero usar um modelo de linguagem (LLM) nas compras que o site ainda não consegue categorizar. Isso ainda está só no plano. Antes disso, preciso deixar o painel mais rápido.
+Quero usar um modelo de linguagem (LLM) nas compras que o site ainda não consegue categorizar. Isso ainda está só no plano.
